@@ -15,14 +15,14 @@
     "bodies": "node scripts/bodies.mjs"
   },
   "devDependencies": {
-    "typescript": "^7.0.2",
-    "vite": "^8.3.4",
-    "vitest": "^5.0.4"
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
-    "@clerk/clerk-js": "^6.39.0",
-    "@fontsource/press-start-2p": "^5.3.0",
-    "@fontsource/vt323": "^5.3.0"
+    "@clerk/clerk-js": "^6.50.6",
+    "@fontsource/press-start-2p": "^6.0.0",
+    "@fontsource/vt323": "^6.0.1"
   },
   "license": "MIT",
   "repository": {
